@@ -2,16 +2,16 @@
 <h1 align="center">Hey, I'm Neill Camburra 👋</h1>
 
 <h3 align="center">Programmer Student | Data Analyst | Tech Enthusiast | Aspiring  Data Engineer</h3>
-<!-- ANIMATED TYPING - EMERALD & GOLD -->
+<!-- ANIMATED TYPING - BLUE & GOLD -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=50C878&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights;Learning+%7C+Building+%7C+Improving;Exploring+the+World+of+Technology;Future+Data+Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights;Learning+%7C+Building+%7C+Improving;Exploring+the+World+of+Technology;Future+Data+Engineer" />
 </p>
 
-<!-- EMERALD GREEN & GOLD HEADER -->
+<!-- MIDNIGHT BLUE & GOLD HEADER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,40:065F46,75:50C878,100:D4AF37&height=140&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,40:142B52,75:1E3A8A,100:D4AF37&height=140&section=header"/>
 </p>
 
 ## 🧑🏾‍💻 About Me
