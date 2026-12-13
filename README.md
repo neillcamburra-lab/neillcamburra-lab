@@ -78,7 +78,7 @@ I enjoy exploring data, identifying patterns, and transforming raw information i
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="mailto:neillcamburratauzene@gmail.com">
+  <a href="mailto:loloboy901@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
